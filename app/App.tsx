@@ -21,7 +21,13 @@ export default function App() {
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-end bg-slate-100 dark:bg-slate-950">
-      <div className="mx-auto w-full max-w-5xl">
+      <div className="mx-auto w-full max-w-5xl py-8">
+        {/* 画面タイトル */}
+        <h1 className="mb-4 text-2xl font-semibold text-slate-900 dark:text-slate-50">
+          IT問い合わせ
+        </h1>
+
+        {/* ChatKit のチャットUI */}
         <ChatKitPanel
           theme={scheme}
           onWidgetAction={handleWidgetAction}
